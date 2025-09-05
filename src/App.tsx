@@ -1,9 +1,14 @@
 import { RouterProvider } from "react-router";
 import "./App.css";
 import { router } from "./config/router";
+import HomeContextProvider from "./context/Providers/HomeContextProvider";
 
 function App() {
-  return <RouterProvider router={router} />;
+  return (
+    <HomeContextProvider>
+      <RouterProvider router={router} />
+    </HomeContextProvider>
+  );
 }
 
 export default App;
